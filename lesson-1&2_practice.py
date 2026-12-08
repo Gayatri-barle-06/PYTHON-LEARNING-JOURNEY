@@ -32,15 +32,16 @@ print(len(word))
 print(word.count("A"))
 print(word)
 
+"""Write the code to get: (a) the number 6, (b) the number 7, 
+(c) the full second row, (d) the number 1 using negative indexing."""
+
 m = [[1, 2, 3],
      [4, 5, 6],
      [7, 8, 9]]
 
-"""Write the code to get: (a) the number 6, (b) the number 7, 
-(c) the full second row, (d) the number 1 using negative indexing."""
 print(m[1][2], m[2][0], m[1], m[-3][-3])
 
-""" Q13. Write a program that prints the ASCII value of 
+""" Write a program that prints the ASCII value of 
 each character of the word "Gayatri"."""
 
 
@@ -58,13 +59,28 @@ for a, b in enumerate(nums):
 
 word = "PYTHON"
 for a in word:
-    print(a, ord(a))
+    print(a, ord(a))    # ord() this function is used for getting unicode number of any character
 
 unicode = 80,89,84,72,79,78
 for a in unicode: 
-    print(a,chr(a))
+    print(a,chr(a))    # chr() through this funtion we can print charaters by their unicode number 
 
 wordd = "PyThOn"
 for a in wordd:
-    if 65 <= 90:
+    if 65 <= ord(a) <= 90:   
         print(a, ord(a))
+
+
+Num = [8,2,10,3,9,4,5,6]
+print(Num)
+print(Num[2])
+a = Num.sort()  # this code returns None 
+print(Num.sort())
+print(a)
+
+for a in range(65, 91):
+    print(chr(a), end = "  ")
+
+alpha = "ABCDEFGHIJKLMNoPQRSTUVWXYZ"
+for a in alpha:
+    print(ord(a))
