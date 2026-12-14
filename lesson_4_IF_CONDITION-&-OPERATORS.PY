@@ -4,6 +4,11 @@
 """ ( +, -, *, /, <, >, ==, =!, <=, >=, and, or, not)"""
 
 # addition 
+from ast import For
+from itertools import count
+import re
+
+
 print(4+5)
 a = 9
 b = 6
@@ -101,11 +106,41 @@ word = "1g3h4t5f5yeju7"
 for a in word:
     if a.isdigit():
         print(a)
+        
 
+# For word = "1g3h4t5f5yeju7", print the sum of all digits. Careful: a is text, so you need int(a) before adding. (Hint: start with total = 0.
+
+result = 0
+for a in word:
+    if a.isdigit():
+        result = result + int(a)
+print(result)
+
+# For word = "1g3h4t5f5yeju7", count how many digits are there.
+count=0
+for a in word: 
+    if a.isalpha():
+        count = count + 1
+print(count)
+
+# For word1 = "fjoeifeifjefer5f4er6geg4gt54rg", count how many letters are vowels. (You already know in "aeiou".)
 
 word1 = "fjoeifeifjefer5f4er6geg4gt54rg"
 for a in word1:
     if a.isalpha():
         print(a)
 
-# Challenge 2. For word1 = "fjoeifeifjefer5f4er6geg4gt54rg", count how many letters are vowels. (You already know in "aeiou".)
+total = 0
+for a in word1:
+    if a in "oie":
+        print(a)
+        total = total + 1
+print(total)
+
+# For nums = [10, 15, 20, 25, 30], find the sum of only the even numbers.
+nums = [10, 15, 20, 25, 30]
+for a in nums:
+    if a % 2 == 0:
+        print(a)
+        total = total + a
+print(total)
