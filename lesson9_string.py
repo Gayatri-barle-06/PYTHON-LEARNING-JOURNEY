@@ -12,11 +12,11 @@ b = 'barle '
 print(b * 3)
 print(a + " " + b)
 
-#  STRING METHODS 
+#  STRING REPLACE METHODS 
 
 junk_food = "pizza"
 print(junk_food)
 print("pizza".replace('p', 'P'))
-new_jf = "pizza".replace('z', 'Z')
-print(new_jf)
 print(junk_food)
+print("gayatri".replace('a', 'A'))
+
